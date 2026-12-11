@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>イタリア語道場 RIPASSO｜思い出して、すぐ話す</title>
+<meta name="description" content="昔話せたイタリア語を思い出して、日常会話と旅行で困らなくする練習。反応時間を計る思い出しドリルと、バール・駅・市場・薬局・旧友との会話シミュレーション。">
+<meta name="theme-color" content="#9c3d2e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ee,#17120d);--ink:light-dark(#2a1f16,#f6ede2);--muted:light-dark(#6e5f50,#bcae9c);--card:light-dark(#fff,#221a14);--line2:light-dark(#eaddc9,#3a2e24);--sun:#c8553d;--sunink:light-dark(#b0432c,#f08a6c);--dusk:#2f4a3a;--gold:#f2c14e;--goldink:light-dark(#8a6400,#f2c14e);--ok:light-dark(#2e7d32,#7fd38a);--soft:light-dark(#f6ecdd,#2b211a)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Zen Kaku Gothic New","Hiragino Sans",sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
+button,input,select{font:inherit;color:inherit}
+.en{font-family:"Helvetica Neue",Arial,sans-serif}
+.top{position:relative;background:linear-gradient(180deg,#f2b880 0%,#e07a4f 42%,#9c3d2e 78%,#3b2a20 100%);color:#fff;overflow:hidden;padding-top:env(safe-area-inset-top)}
+.top svg{position:absolute;inset:0;width:100%;height:100%}
+.topin{position:relative;max-width:960px;margin:0 auto;padding:18px max(16px,4vw) 20px;min-height:150px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:flex-end;justify-content:space-between}
+.tag{display:inline-block;font:400 15px/1 Anton,Impact,sans-serif;letter-spacing:.12em;background:var(--sun);color:#fff;border-radius:6px;padding:5px 8px 4px;margin-bottom:6px}
+h1{font-size:clamp(24px,4.6vw,38px);line-height:1.15;margin:0;font-weight:900}
+.sub{margin:4px 0 0;font-size:14px;color:#fff1e4}
+.stats{display:flex;gap:8px;flex-wrap:wrap}
+.st{background:rgba(43,26,16,.45);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:6px 12px}
+.st b{display:block;font:400 24px/1.1 Anton,Impact,sans-serif;color:var(--gold);white-space:nowrap}
+.st span{font-size:12px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line2)}
+.tabs{max-width:960px;margin:0 auto;display:flex;gap:4px;padding:0 max(12px,4vw);overflow-x:auto}
+.tabs button{flex:none;border:0;background:none;padding:14px 12px 12px;font-weight:700;color:var(--muted);border-bottom:3px solid transparent;cursor:pointer;min-height:48px}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--sun)}
+main{max-width:960px;margin:0 auto;padding:18px max(16px,4vw) 40px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.chip{border:1px solid var(--line2);background:var(--card);border-radius:999px;padding:7px 14px;cursor:pointer;font-size:14px;min-height:40px}
+.chip[aria-pressed=true]{background:var(--dusk);border-color:var(--dusk);color:#fff}
+.card{background:var(--card);border:1px solid var(--line2);border-radius:18px;padding:20px clamp(16px,3vw,30px) 22px;box-shadow:0 10px 30px -22px rgba(42,27,77,.6)}
+.meta{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);border-bottom:2px dashed var(--line2);padding-bottom:10px;margin-bottom:14px}
+.dots{display:inline-flex;gap:3px;vertical-align:middle}.dots i{width:8px;height:8px;border-radius:50%;background:var(--line2)}.dots i.f{background:var(--sun)}
+.lbl{font-size:13px;color:var(--muted);font-weight:700;margin:0 0 6px}
+.ja{font-size:clamp(21px,3.8vw,28px);font-weight:900;line-height:1.45;margin:0 0 14px}
+.model{font-size:clamp(20px,3.6vw,27px);font-weight:700;line-height:1.4;margin:4px 0 8px}
+.big{display:flex;align-items:center;gap:14px;width:100%;border:0;border-radius:16px;padding:14px 18px;min-height:76px;background:var(--sun);color:#fff;font-weight:900;font-size:19px;cursor:pointer;text-align:left}
+.big .ic{flex:none;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.22);display:grid;place-items:center}
+.big svg{width:24px;height:24px}
+.big small{display:block;font-weight:400;font-size:13px;opacity:.9}
+.big.on{background:var(--dusk)}
+.big.on .ic{animation:pulse 1s infinite}
+.big.sub2{background:transparent;color:var(--ink);border:1.5px solid var(--line2);min-height:56px;font-size:16px}
+.big.sub2 .ic{background:var(--soft)}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(255,255,255,.25)}}
+@media(prefers-reduced-motion:reduce){.big.on .ic{animation:none}}
+.bar{height:10px;border-radius:99px;background:var(--soft);overflow:hidden;margin:4px 0 6px}
+.bar i{display:block;height:100%;width:100%;background:var(--gold);border-radius:99px}
+.bar.late i{background:var(--sun);width:100%!important;transition:none!important}
+.bar.ok i{background:var(--ok)}
+.clock{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);font-weight:700}
+.clock .late{color:var(--sunink)}
+.live{min-height:2.4em;font-size:19px;margin:10px 0 0;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+.btn{border:0;border-radius:12px;padding:12px 18px;min-height:48px;font-weight:700;cursor:pointer;background:var(--dusk);color:#fff}
+.btn.sun{background:var(--sun)}
+.btn.ghost{background:transparent;border:1.5px solid var(--line2);color:var(--ink)}
+.say{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line2);background:var(--card);border-radius:999px;padding:6px 14px;min-height:40px;cursor:pointer;font-size:14px}
+.say svg{width:18px;height:18px}
+.heard{font-size:20px;line-height:1.5;margin:6px 0 0}
+.scores{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.pill{border-radius:12px;padding:8px 12px;background:var(--soft);font-size:14px;line-height:1.3}
+.pill b{display:block;font:400 24px/1.1 Anton,Impact,sans-serif}
+.pill.good b{color:var(--ok)}.pill.mid b{color:var(--goldink)}.pill.bad b{color:var(--sunink)}
+.kws{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.kw{border-radius:8px;padding:3px 9px;font-size:15px;border:1.5px solid}
+.kw.y{border-color:var(--ok);color:var(--ok)}.kw.n{border-color:var(--sunink);color:var(--sunink);border-style:dashed}
+.words{font-size:clamp(19px,3.4vw,24px);line-height:1.6;margin:8px 0}
+.words .hit{color:var(--ok)}
+.words .miss{color:var(--sunink);text-decoration:underline;text-underline-offset:4px}
+.fb{border-radius:12px;padding:10px 14px;margin:12px 0 0;background:var(--soft)}
+.fb.g2{border-left:5px solid var(--ok)}.fb.g1{border-left:5px solid var(--gold)}.fb.g0{border-left:5px solid var(--sun)}
+.fb p{margin:3px 0}
+.snd{margin:6px 0 0;padding-left:1.2em}.snd li{margin:2px 0}
+.rate{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:18px}
+.rate button{min-height:60px;border-radius:12px;border:1.5px solid var(--line2);background:var(--card);cursor:pointer;font-weight:700;line-height:1.25;padding:6px}
+.rate button small{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+.rate button.sug{background:var(--sun);border-color:var(--sun);color:#fff}
+.rate button.sug small{color:#ffe7df}
+.note{font-size:13px;color:var(--muted);margin:10px 0 0}
+.err{color:var(--sunink);font-size:14px;margin:8px 0 0}
+.check{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--muted);margin-top:12px;min-height:32px;cursor:pointer}
+.check input{width:20px;height:20px}
+input[type=text],.search{width:100%;border:1.5px solid var(--line2);border-radius:12px;background:var(--bg);padding:10px 12px;font-size:16px}
+.done{text-align:center;padding:30px 16px}
+.done b.huge{font:400 56px/1 Anton,Impact,sans-serif;color:var(--sunink);display:block}
+.scenes{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.scene{text-align:left;border:1px solid var(--line2);background:var(--card);border-radius:14px;padding:16px;cursor:pointer;min-height:100px}
+.scene b{display:block;font-size:17px}.scene span{font-size:13px;color:var(--muted)}
+.msg{border-radius:16px;padding:12px 14px;margin:0 0 10px;background:var(--card);border:1px solid var(--line2)}
+.msg .who{font-size:12px;color:var(--muted);font-weight:700}
+.msg .t{font-size:19px;line-height:1.45}.msg .tr{font-size:14px;color:var(--muted);margin-top:4px}
+.msg .tools{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.hidden-en{letter-spacing:.2em;color:var(--muted)}
+.task{border-radius:12px;background:var(--soft);padding:10px 14px;margin:0 0 14px;font-weight:700}
+.task small{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+table.sum{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px;text-align:left}
+table.sum td,table.sum th{border-bottom:1px solid var(--line2);padding:8px 6px;vertical-align:top}
+table.sum th{color:var(--muted);font-weight:700}
+.book{border-top:1px solid var(--line2)}
+.bk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) auto;gap:4px 16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line2)}
+.bk .j{font-weight:700}
+details.set{margin-top:30px;border-top:1px solid var(--line2);padding-top:12px;font-size:15px}
+details.set summary{cursor:pointer;font-weight:700;min-height:40px}
+.setrow{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:10px 0}
+.setrow select{border:1.5px solid var(--line2);border-radius:10px;padding:8px 10px;background:var(--card);font-size:16px}
+footer{max-width:960px;margin:0 auto;padding:0 max(16px,4vw) 30px;font-size:13px;color:var(--muted)}
+footer a{color:inherit}
+.hide{display:none!important}
+@media(max-width:640px){.bk{grid-template-columns:minmax(0,1fr) auto}.bk .e{grid-column:1/2}.st{padding:5px 9px}.st b{font-size:20px}}
+</style>
+</head>
+<body>
+<header class="top">
+<svg viewBox="0 0 1200 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<circle cx="300" cy="120" r="60" fill="#ffe0a8" opacity=".55"/>
+<g fill="#3b2a20" opacity=".9">
+<rect x="560" y="150" width="420" height="50"/>
+<path d="M690 150 Q690 70 760 62 Q830 70 830 150Z"/><rect x="752" y="44" width="16" height="22"/><circle cx="760" cy="40" r="5"/>
+<rect x="640" y="110" width="50" height="40"/><rect x="830" y="118" width="60" height="32"/>
+<rect x="900" y="40" width="26" height="110"/><rect x="896" y="34" width="34" height="8"/>
+<rect x="590" y="126" width="40" height="24"/><rect x="940" y="120" width="40" height="30"/>
+<path d="M1040 200 C1030 150 1040 90 1050 60 C1060 90 1070 150 1060 200Z"/>
+<path d="M1090 200 C1082 160 1090 110 1098 86 C1106 110 1114 160 1106 200Z"/>
+<path d="M120 200 C110 150 120 100 130 74 C140 100 150 150 140 200Z"/>
+<path d="M480 200 C472 160 480 120 488 96 C496 120 504 160 496 200Z"/>
+</g>
+<rect x="0" y="190" width="1200" height="10" fill="#2b1a10"/>
+</svg>
+<div class="topin">
+<div><span class="tag">RIPASSO</span><h1>イタリア語道場 思い出して、すぐ話す</h1><p class="sub">忘れたんじゃない、しまってあるだけ。声に出して引き出そう。</p></div>
+<div class="stats">
+<div class="st"><b id="sStreak">0日</b><span>連続</span></div>
+<div class="st"><b id="sToday">0回</b><span>今日</span></div>
+<div class="st"><b id="sRt">—</b><span>今日の平均反応</span></div>
+<div class="st"><b id="sLearned">0</b><span>即答できた文</span></div>
+</div>
+</div>
+</header>
+<nav><div class="tabs">
+<button data-v="drill" aria-selected="true">思い出しドリル</button>
+<button data-v="meet" aria-selected="false">会話シミュレーション</button>
+<button data-v="book" aria-selected="false">表現集</button>
+</div></nav>
+<main>
+<section id="vDrill"><div class="chips" id="deckChips"></div><div id="drill"></div></section>
+<section id="vMeet" class="hide"><div id="meet"></div></section>
+<section id="vBook" class="hide">
+<input class="search" id="q" type="search" placeholder="日本語かイタリア語で探す" aria-label="表現集を探す">
+<div class="chips" id="bookChips" style="margin-top:12px"></div>
+<div class="book" id="book"></div>
+</section>
+<details class="set"><summary>設定</summary>
+<div class="setrow"><label for="lim">話し始めるまでの制限時間</label><select id="lim"><option value="3">3秒（鬼）</option><option value="5">5秒</option><option value="8">8秒</option><option value="12">12秒（思い出すまで）</option></select></div>
+<div class="setrow"><label for="rate">相手の話す速さ</label><select id="rate"><option value="0.85">ゆっくり</option><option value="1">ふつう</option><option value="1.15">速め（現地に近い）</option></select></div>
+<div class="setrow"><label for="per">1回の問題数</label><select id="per"><option>6</option><option>10</option><option>15</option><option>20</option></select></div>
+<div class="setrow"><button class="btn ghost" id="reset">練習の記録を消す</button></div>
+</details>
+</main>
+<footer id="foot">声で答えるには、マイクの使用を許可してください（パソコンは Chrome、iPhone は Safari がおすすめ）。練習の記録はこの端末にだけ保存されます。</footer>
+<script>
+{
+/* ---------- 文例：[日本語, イタリア語, 必ず入れたい言葉（| は言い換えOK）] ---------- */
+const RAW={
+day:[
+["久しぶり！元気だった？","Quanto tempo! Come stai?",["quanto tempo","come stai|come va"]],
+["実は大学でイタリア語を勉強していました。","In realtà ho studiato italiano all'università.",["ho studiato","universita"]],
+["少し錆びついているので、ゆっくり話してもらえますか？","Sono un po' arrugginito, può parlare più lentamente?",["arrugginit","piu lentamente|piu piano"]],
+["もう一度言ってもらえますか？","Può ripetere, per favore?",["ripetere"]],
+["この単語はどういう意味ですか？","Cosa significa questa parola?",["significa|vuol dire","parola"]],
+["イタリアに来るのは10年ぶりです。","Sono dieci anni che non vengo in Italia.",["dieci anni|10 anni","italia"]],
+["週末は何をしたの？","Cosa hai fatto nel fine settimana?",["hai fatto","fine settimana|weekend"]],
+["また会えて本当にうれしい！","Che piacere rivederti!",["piacere","rivederti|vederti"]]],
+viaggio:[
+["中央駅までの切符を1枚ください。","Un biglietto per la stazione centrale, per favore.",["biglietto","centrale"]],
+["次のフィレンツェ行きの電車は何時に出ますか？","A che ora parte il prossimo treno per Firenze?",["che ora","prossimo treno","firenze"]],
+["切符は刻印しないといけませんか？","Devo convalidare il biglietto?",["convalidare|obliterare|timbrare","biglietto"]],
+["どうやら電車が遅れているようです。","Sembra che il treno sia in ritardo.",["sembra che","sia","ritardo"]],
+["このバスはドゥオモに行きますか？","Questo autobus va al Duomo?",["autobus|bus","duomo"]],
+["田中の名前で予約しています。","Ho una prenotazione a nome Tanaka.",["prenotazione","a nome"]],
+["チェックアウトは何時ですか？","A che ora è il check-out?",["che ora","check out|checkout|partenza"]],
+["ここに荷物を置いていってもいいですか？","Posso lasciare qui i bagagli?",["lasciare","bagagli|valigi"]],
+["部屋のエアコンが動きません。","L'aria condizionata in camera non funziona.",["aria condizionata","non funziona"]]],
+cibo:[
+["カプチーノとコルネットをください。","Un cappuccino e un cornetto, per favore.",["cappuccino","cornetto"]],
+["4人ですが、席はありますか？","Avete un tavolo per quattro?",["tavolo","quattro|4"]],
+["今夜8時に2人で予約したいのですが。","Vorrei prenotare un tavolo per due, stasera alle otto.",["vorrei prenotare|vorrei riservare","due|2","stasera","otto|8"]],
+["今日のおすすめは何ですか？","Cosa ci consiglia oggi?",["consiglia"]],
+["ナッツのアレルギーがあります。","Sono allergico alla frutta a guscio.",["allergic","frutta a guscio|noci"]],
+["前菜はなしで、メインだけにします。","Niente antipasto, prendo solo il secondo.",["niente|senza","antipasto","solo","secondo"]],
+["炭酸なしの水をください。","Un'acqua naturale, per favore.",["acqua","naturale|liscia"]],
+["お会計をお願いします。","Il conto, per favore.",["conto"]],
+["全部本当においしかったです！","Era tutto buonissimo!",["buonissimo|squisito|delizioso|ottimo"]]],
+spesa:[
+["見ているだけです、ありがとう。","Sto solo guardando, grazie.",["solo guardando|solo un occhiata"]],
+["これの別の色はありますか？","Ce l'avete in un altro colore?",["avete","altro colore"]],
+["試着してもいいですか？","Posso provarlo?",["posso","provar"]],
+["トマトを1キロとバジルを少しください。","Un chilo di pomodori e un po' di basilico, per favore.",["chilo|kg","pomodori","basilico"]],
+["少し安くしてもらえませんか？","Mi può fare uno sconto?",["sconto"]],
+["カードで払えますか？","Posso pagare con la carta?",["pagare","carta"]],
+["プレゼントなので包んでもらえますか？","Me lo può incartare? È un regalo.",["incartare|pacchetto|confezione","regalo"]]],
+guai:[
+["財布を盗まれました。","Mi hanno rubato il portafoglio.",["rubato","portafoglio"]],
+["一番近い薬局はどこですか？","Dov'è la farmacia più vicina?",["farmacia","piu vicina"]],
+["昨日から熱があります。","Ho la febbre da ieri.",["febbre","da ieri"]],
+["頭がひどく痛いです。","Ho un forte mal di testa.",["mal di testa"]],
+["道に迷ってしまいました。","Mi sono perso.",["mi sono pers"]],
+["警察を呼んでください！","Chiami la polizia!",["chiam","polizia"]],
+["電車に乗り遅れました。どうすればいいですか？","Ho perso il treno. Cosa devo fare?",["perso il treno","cosa devo fare|cosa posso fare|cosa faccio"]]],
+opin:[
+["その意見には賛成できません。","Non sono d'accordo.",["non sono d accordo"]],
+["私の考えでは、この方がいいと思います。","Secondo me, è meglio così.",["secondo me|per me","meglio"]],
+["それはすごくいい考えですね！","È un'ottima idea!",["ottima|bella|buona","idea"]],
+["正直に言うと、少しがっかりしました。","A dire la verità, sono rimasto un po' deluso.",["a dire la verita|sinceramente|onestamente","delus"]],
+["私はどちらでも構いません。","Per me è uguale.",["uguale|indifferente|lo stesso"]],
+["楽しみで仕方ない！","Non vedo l'ora!",["non vedo l ora"]],
+["それは残念！","Che peccato!",["peccato"]]],
+fill:[
+["ええと…なんて言うんだっけ…","Allora... come si dice...",["come si dice"]],
+["つまり、言いたいのは…","Cioè, quello che voglio dire è...",["cioe|voglio dire"]],
+["要するに、問題ないってことね。","Insomma, non c'è problema.",["insomma","problema"]],
+["ちょっと待って、考えさせて。","Aspetta, fammi pensare.",["aspett","pensare"]],
+["ところで、明日は何するの？","A proposito, cosa fai domani?",["a proposito|comunque","domani"]],
+["そうそう、まさにその通り！","Esatto, proprio così!",["esatto|appunto","proprio cosi"]]],
+gram:[
+["【条件法】窓を開けていただけますか？","Potrebbe aprire la finestra?",["potrebbe|potresti","aprire","finestra"]],
+["【接続法】あなたが来てくれるといいな。","Spero che tu venga.",["spero che","venga"]],
+["【接続法半過去＋条件法】もしお金があれば、ローマに住むのに。","Se avessi i soldi, vivrei a Roma.",["se avessi","vivrei","roma"]],
+["【半過去と近過去】子どもの頃は毎年夏に海へ行っていたけど、去年は行かなかった。","Da piccolo andavo al mare ogni estate, ma l'anno scorso non ci sono andato.",["andavo","ogni estate","non ci sono andat"]],
+["【複合代名詞】その本なら、彼に渡したよ（「それを彼に」を1語で）。","Il libro? Gliel'ho dato.",["glielo|gliel","dato"]],
+["【ci の用法】そこにはもう3回行ったことがあります。","Ci sono già stato tre volte.",["ci sono","stat","tre volte|3 volte"]],
+["【ne の用法】（りんごを）2つほしいです。","Ne vorrei due.",["ne","vorrei","due|2"]],
+["【未来形】着いたら電話するね。","Quando arriverò, ti chiamerò.",["arriv","chiam"]]]};
+const DECKS={day:'あいさつ・近況',viaggio:'移動・ホテル',cibo:'バール・レストラン',spesa:'買い物',guai:'困ったとき',opin:'気持ち・意見',fill:'つなぎ言葉',gram:'文法の勘を戻す'};
+
+/* ---------- 会話の場面：相手のイタリア語, 訳, あなたへの指示, お手本, 必ず入れたい言葉 ---------- */
+const SC=[
+{t:'バールで朝ごはん',w:'バリスタ',s:'注文・カウンター・支払い',lines:[
+["Buongiorno! Cosa le preparo?","おはようございます！何にしますか？","カプチーノと、クリーム入りのコルネットを頼む","Un cappuccino e un cornetto alla crema, per favore.",["cappuccino","cornetto","crema"]],
+["Lo prende al banco o si siede?","カウンターで？ それとも座りますか？","カウンターで（立って）と答える","Al banco, grazie.",["banco"]],
+["Ecco a lei. Altro?","どうぞ。ほかには？","お水も一杯ほしいと言う","Sì, anche un bicchiere d'acqua, per favore.",["bicchiere|anche","acqua"]],
+["Sono quattro euro e venti.","4ユーロ20セントです。","カードで払えるか聞く","Posso pagare con la carta?",["pagare","carta"]],
+["Certo. Buona giornata!","もちろん。よい一日を！","お礼を言って、また明日来ると言う","Grazie, a domani!",["grazie","domani"]]]},
+{t:'ホテルで部屋のトラブル',w:'フロント係',s:'チェックイン・Wi-Fi・エアコン故障',lines:[
+["Buonasera, benvenuto. Ha una prenotazione?","こんばんは、ようこそ。ご予約はありますか？","田中の名前で3泊予約していると伝える","Sì, ho una prenotazione a nome Tanaka per tre notti.",["prenotazione","nome","tre notti|3 notti"]],
+["Perfetto. Mi serve un documento, per favore.","結構です。身分証をお願いします。","パスポートを渡しながら「どうぞ、パスポートです」と言う","Ecco il mio passaporto.",["ecco","passaporto"]],
+["La colazione è dalle sette alle dieci.","朝食は7時から10時です。","Wi-Fi のパスワードを聞く","Qual è la password del Wi-Fi?",["password","wi fi|wifi"]],
+["Pronto, reception. Mi dica.","（夜、電話で）はい、フロントです。どうぞ。","部屋のエアコンが動かないと伝える","Buonasera, l'aria condizionata in camera non funziona.",["aria condizionata","non funziona"]],
+["Mi dispiace. Mandiamo subito qualcuno.","申し訳ありません。すぐに人を行かせます。","今夜中に直せないなら、部屋を変えてもらえるか頼む（se を使う）","Se non si può riparare stasera, potrei cambiare camera?",["se","stasera","cambiare camera"]]]},
+{t:'駅の窓口と電車の遅れ',w:'駅員',s:'切符・遅延・席・乗り換え',lines:[
+["Desidera?","ご用件は？","次のフィレンツェ行きの切符を1枚ほしいと言う","Un biglietto per il prossimo treno per Firenze, per favore.",["biglietto","prossimo treno","firenze"]],
+["C'è un Frecciarossa alle dieci e un quarto, ma è in ritardo di venti minuti.","10時15分のフレッチャロッサがありますが、20分遅れています。","かまわない、それにすると言う","Va bene, prendo quello.",["va bene|d accordo","prendo"]],
+["Prima o seconda classe?","1等ですか、2等ですか？","2等で、窓側の席がいいと言う","Seconda classe, e vorrei un posto vicino al finestrino.",["seconda","finestrino"]],
+["Sono quarantacinque euro.","45ユーロです。","乗り換えが必要か聞く","Devo cambiare treno?",["devo","cambiare"]],
+["No, è diretto. Binario otto.","いいえ、直通です。8番線です。","すみません、8番線はどこか聞く","Scusi, dov'è il binario otto?",["dov|dove","binario","otto|8"]]]},
+{t:'市場で買い物',w:'八百屋・チーズ屋の店主',s:'量の言い方・味見・値段',lines:[
+["Buongiorno! Cosa le do?","こんにちは！何にしましょう？","トマト1キロとバジルを少しほしいと言う","Un chilo di pomodori e un po' di basilico.",["chilo","pomodori","basilico"]],
+["Questi pomodori sono perfetti per il sugo.","このトマトはソースにぴったりですよ。","それにする、明日パスタを作るんだと言う","Perfetto, li prendo. Domani faccio la pasta.",["prendo","domani","pasta"]],
+["Vuole assaggiare questo formaggio? È pecorino di Pienza.","このチーズ、味見しますか？ ピエンツァのペコリーノです。","ぜひ、と言って「すごくおいしい、200グラムください」（ne を使う）","Volentieri! È buonissimo. Me ne dà duecento grammi?",["buonissimo|buono|ottimo","duecento|200","grammi"]],
+["Altro?","ほかには？","これで全部、いくらになるか聞く","No, basta così. Quanto le devo?",["basta","quanto"]],
+["Dodici euro e cinquanta. Facciamo dodici.","12ユーロ50セント。12ユーロでいいですよ。","お礼を言って、親切ですねと言う","Grazie, lei è molto gentile!",["grazie","gentile"]]]},
+{t:'薬局で相談',w:'薬剤師',s:'症状・アレルギー・飲み方',lines:[
+["Buongiorno, mi dica.","こんにちは、どうされました？","昨日から喉が痛くて、少し熱があると言う","Buongiorno, ho mal di gola e un po' di febbre da ieri.",["mal di gola","febbre","da ieri"]],
+["Ha anche la tosse?","咳もありますか？","少しある、特に夜にと言う","Sì, un po', soprattutto di notte.",["un po","notte"]],
+["È allergico a qualche farmaco?","何かの薬にアレルギーはありますか？","知る限りないと言う（che io sappia）","No, che io sappia.",["che io sappia|non credo|non mi sembra"]],
+["Allora le do questo. Due volte al giorno, dopo i pasti.","ではこれを。1日2回、食後に飲んでください。","何日間飲めばいいか聞く","Per quanti giorni devo prenderlo?",["quanti giorni","prender"]],
+["Per cinque giorni. Se non migliora, vada dal medico.","5日間です。良くならなければ、お医者さんに行ってください。","分かりました、どうもありがとうと言う","Va bene, grazie mille.",["va bene|d accordo|capito","grazie"]]]},
+{t:'昔の友だちと再会',w:'ペルージャ時代の友人',s:'近況・思い出（半過去）・また会う約束（未来形）',lines:[
+["Ma dai! Quanto tempo! Come stai?","えーっ！ 久しぶり！ 元気？","元気だよ、また会えてうれしいと言う","Ciao! Sto bene, che piacere rivederti!",["sto bene|bene","piacere","rivederti|vederti"]],
+["Che cosa hai fatto in questi anni?","この何年か、何してたの？","東京で働いていて、イタリア語はあまり使っていなかったと言う","Ho lavorato a Tokyo e non ho usato molto l'italiano.",["lavorato","tokyo","non ho usato|non ho parlato"]],
+["Ma parli ancora benissimo!","でも今もすごく上手じゃない！","ありがとう、でも少し錆びついてると言う","Grazie, ma sono un po' arrugginito.",["grazie","arrugginit"]],
+["Ti ricordi quando studiavamo insieme a Perugia?","ペルージャで一緒に勉強してた頃、覚えてる？","もちろん、毎晩広場でおしゃべりしてたよねと言う（半過去で）","Certo! Ogni sera chiacchieravamo in piazza.",["certo|come no","ogni sera","chiacchieravamo|parlavamo","piazza"]],
+["Dobbiamo vederci più spesso!","もっとしょっちゅう会わなきゃね！","その通り、来年また来たら電話するよと言う（未来形で）","Hai ragione! Quando tornerò l'anno prossimo, ti chiamerò.",["ragione|d accordo","anno prossimo","chiam"]]]}];
+
+const IV=[0,1,3,7,14,30];const LS='laDojoItaliano1';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');const ds=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const today=()=>ds(new Date());const addDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return ds(d)};
+const now=()=>performance.now();
+const MIC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
+const STOP='<svg viewBox="0 0 24 24" fill="currentColor"><rect x="7" y="7" width="10" height="10" rx="2"/></svg>';
+const PLAY='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
+const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>';
+let S={prog:{},days:{},rt:{},rate:1,per:10,lim:5,typeMode:false};try{Object.assign(S,JSON.parse(localStorage.getItem(LS))||{})}catch(e){}
+const save=()=>{try{localStorage.setItem(LS,JSON.stringify({prog:S.prog,days:S.days,rt:S.rt,rate:S.rate,per:S.per,lim:S.lim,typeMode:S.typeMode}))}catch(e){}};
+const ALL=[];for(const k in RAW)RAW[k].forEach((r,i)=>ALL.push({id:k+i,d:k,ja:r[0],en:r[1],k:r[2]}));
+let deck='all',bookDeck='all';
+
+/* ---------- 読み上げ ---------- */
+function voice(){const vs=speechSynthesis.getVoices();return vs.find(v=>/^it/i.test(v.lang)&&/Alice|Federica|Google|Luca|Paola/.test(v.name))||vs.find(v=>/^it/i.test(v.lang))}
+function speak(t,slow,onend){let fired=false;const f=()=>{if(fired)return;fired=true;onend&&onend()};
+ try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='it-IT';u.rate=slow?0.7:+S.rate||1;const v=voice();if(v)u.voice=v;u.onend=f;u.onerror=f;speechSynthesis.speak(u);
+  if(onend)setTimeout(f,(t.split(/\s+/).length*0.42/u.rate+1.5)*1000)}catch(e){f()}}
+const hush=()=>{try{speechSynthesis.cancel()}catch(e){}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)speak(b.dataset.say,!!b.dataset.slow)});
+const sayBtns=t=>`<button class="say" data-say="${esc(t)}">${SPK}聞く</button><button class="say" data-say="${esc(t)}" data-slow="1">${SPK}ゆっくり</button>`;
+
+/* ---------- 聞き取り（ブラウザのイタリア語音声認識） ---------- */
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let noMic=false,active=null;
+const canSR=()=>!!SR&&!noMic&&!S.typeMode;
+function listen(o){ // o.onLive(text) o.onSpeech() o.onDone({text,speechAt,err})
+ const r=new SR();r.lang='it-IT';r.interimResults=true;r.continuous=true;r.maxAlternatives=1;
+ let fin='',live='',speechAt=0,err='',silT=null,done=false;
+ const stop=()=>{try{r.stop()}catch(e){}};
+ const mark=t=>{if(!speechAt){speechAt=t;o.onSpeech&&o.onSpeech()}};
+ r.onspeechstart=()=>mark(now());
+ r.onresult=ev=>{mark(now()-400);fin='';live='';for(let i=0;i<ev.results.length;i++){const x=ev.results[i];if(x.isFinal)fin+=x[0].transcript+' ';else live+=x[0].transcript}
+  o.onLive&&o.onLive((fin+live).trim());clearTimeout(silT);silT=setTimeout(stop,1700)};
+ r.onerror=ev=>{err=ev.error};
+ r.onend=()=>{if(done)return;done=true;clearTimeout(silT);clearTimeout(hardT);active=null;
+  if(err==='not-allowed'||err==='service-not-allowed')noMic=true;o.onDone({text:(fin+live).trim(),speechAt,err})};
+ const hardT=setTimeout(stop,25000);
+ try{r.start()}catch(e){done=true;clearTimeout(hardT);o.onDone({text:'',speechAt:0,err:'start'});return null}
+ active={stop};return active}
+
+/* ---------- 判定 ---------- */
+const NUM={zero:0,uno:1,due:2,tre:3,quattro:4,cinque:5,sei:6,sette:7,otto:8,nove:9,dieci:10,undici:11,dodici:12,quindici:15,venti:20,trenta:30,quaranta:40,cinquanta:50,cento:100,duecento:200};
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’'`-]/g,' ').replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(Boolean).map(w=>NUM[w]!==undefined?String(NUM[w]):w)}
+const tokEq=(h,k)=>h===k||(k.length>=4&&h.startsWith(k)&&h.length-k.length<=3)||(h.length>=4&&k.startsWith(h)&&k.length-h.length<=2);
+function kwHit(kw,heardToks){return kw.split('|').some(alt=>{const a=norm(alt);if(!a.length)return false;for(let i=0;i+a.length<=heardToks.length;i++){if(a.every((t,j)=>tokEq(heardToks[i+j],t)))return true}return false})}
+function judgeKw(kws,heard){const h=norm(heard||'');const res=kws.map(k=>({k:k.split('|')[0],ok:kwHit(k,h)}));const n=res.filter(x=>x.ok).length;return{res,ratio:kws.length?n/kws.length:1}}
+function compare(target,heard){const pool=norm(heard);return target.split(/\s+/).map(tok=>{const n=norm(tok);if(!n.length)return{tok,st:'hit'};const ok=n.every(x=>{const i=pool.findIndex(p=>tokEq(p,x));if(i<0)return false;pool.splice(i,1);return true});return{tok,st:ok?'hit':'miss'}})}
+function tip(w){const x=w.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z]/g,'');const d=x.match(/([bcdfglmnprstvz])\1/);
+ if(d)return'二重子音の「'+d[0]+'」は、小さい「ッ」を入れるつもりで一拍ためる';
+ if(/gli/.test(x))return'gli は舌の真ん中を上あごに付けて「リィ」（グリにしない）';
+ if(/gn/.test(x))return'gn は「ニャ・ニョ」の音。舌の真ん中を上あごに当てる';
+ if(/sc[ei]/.test(x))return'sce・sci は「シェ・シ」';
+ if(/ch/.test(x))return'ch は「キ・ケ」（チにしない）';
+ if(/c[ei]/.test(x))return'ce・ci は「チェ・チ」';
+ if(/gh/.test(x))return'gh は「ギ・ゲ」（ジにしない）';
+ if(/r/.test(x))return'r は舌先を1回はじく（ラ行を軽く巻く）。英語の r にしない';
+ if(/z/.test(x))return'z は「ツ」か「ヅ」。サ行やザ行にしない';
+ if(/^h/.test(x))return'h は読まない（ho は「オ」）';
+ return'最後の母音まではっきり言い切る。英語のように弱めない';}
+const kwHtml=j=>`<div class="kws">${j.res.map(x=>`<span class="kw en ${x.ok?'y':'n'}">${x.ok?'✓':'✗'} ${esc(x.k)}</span>`).join('')}</div>`;
+const fmt=s=>s==null?'—':s.toFixed(1)+'秒';
+const rtCls=s=>s==null?'bad':s<=S.lim?'good':s<=S.lim*2?'mid':'bad';
+const rtMsg=s=>s==null?'声が届きませんでした':s<=S.lim?'即答！':s<=S.lim*2?'もう少し早く':'遅い';
+
+/* ---------- 記録 ---------- */
+function streak(){let n=0;const d=new Date();if(!S.days[today()])d.setDate(d.getDate()-1);while(S.days[ds(d)]){n++;d.setDate(d.getDate()-1)}return n}
+function stats(){$('#sStreak').textContent=streak()+'日';$('#sToday').textContent=(S.days[today()]||0)+'回';const r=S.rt[today()];$('#sRt').textContent=r&&r[1]?(r[0]/r[1]).toFixed(1)+'秒':'—';$('#sLearned').textContent=ALL.filter(c=>(S.prog[c.id]?.b||0)>=3).length+'/'+ALL.length}
+function bump(rt){S.days[today()]=(S.days[today()]||0)+1;if(rt!=null){const r=S.rt[today()]||[0,0];r[0]+=rt;r[1]++;S.rt[today()]=r}save();stats()}
+
+/* ---------- 瞬発ドリル ---------- */
+let Q=[],qi=0,X={phase:'ready'},tick=null;
+function buildQueue(){const t=today();const pool=ALL.filter(c=>deck==='all'||c.d===deck);
+ const due=pool.filter(c=>S.prog[c.id]&&S.prog[c.id].due<=t);const fresh=pool.filter(c=>!S.prog[c.id]).sort(()=>Math.random()-.5);
+ Q=due.concat(fresh).slice(0,+S.per||10);qi=0;X={phase:'ready'}}
+function chips(el,cur,cb){el.innerHTML=[['all','ぜんぶ'],...Object.entries(DECKS)].map(([k,v])=>`<button class="chip" data-k="${k}" aria-pressed="${k===cur}">${esc(v)}</button>`).join('');el.onclick=e=>{const b=e.target.closest('.chip');if(b)cb(b.dataset.k)}}
+function startBar(onLate){const bar=$('#bar');if(!bar)return;const i=bar.querySelector('i');i.style.transition='none';i.style.width='100%';
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{i.style.transition=`width ${S.lim}s linear`;i.style.width='0%'}));
+ clearTimeout(tick);tick=setTimeout(()=>{if(!bar.classList.contains('ok')){bar.classList.add('late');onLate&&onLate()}},S.lim*1000)}
+function stopBar(){const bar=$('#bar');if(!bar||bar.classList.contains('late'))return;const i=bar.querySelector('i');i.style.width=getComputedStyle(i).width;i.style.transition='none';bar.classList.add('ok');clearTimeout(tick)}
+const meta=c=>{const b=S.prog[c.id]?.b||0;return `<div class="meta"><span>${esc(DECKS[c.d])}</span><span>${qi+1} / ${Q.length}　<span class="dots">${[1,2,3,4,5].map(i=>`<i class="${b>=i?'f':''}"></i>`).join('')}</span></span></div>`};
+function go(){hush();if(active)active.stop();const c=Q[qi];X={phase:'go',t0:now()};renderDrill();
+ const live=$('#live'),clk=$('#clk');
+ startBar(()=>{clk.innerHTML='<span class="late">時間切れ！ でも最後まで言い切ろう</span>'});
+ if(canSR()){
+  const b=$('#stopB');
+  listen({onSpeech:()=>{X.speechAt=X.speechAt||now();stopBar();clk.textContent='話しています…'},onLive:t=>{live.textContent=t},
+   onDone:r=>{if(X.phase!=='go')return;clearTimeout(tick);
+    if(r.err==='not-allowed'||r.err==='service-not-allowed'){X={phase:'go'};go();return}
+    const sa=r.speechAt||X.speechAt;X={phase:'res',heard:r.text,react:r.text&&sa?Math.max(0,(sa-X.t0)/1000):null};bump(X.react);renderDrill();speak(c.en)}});
+  b.onclick=()=>{b.querySelector('.rl').textContent='…';setTimeout(()=>active&&active.stop(),400)};
+ }else{
+  const inp=$('#typed');inp.focus();inp.oninput=()=>{if(!X.speechAt){X.speechAt=now();stopBar();clk.textContent='入力中…'}};
+  const fin=()=>{const v=inp.value.trim();if(!v)return;clearTimeout(tick);X={phase:'res',heard:v,typed:1,react:Math.max(0,(X.speechAt-X.t0)/1000)};bump(X.react);renderDrill();speak(c.en)};
+  inp.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();fin()}};$('#typedGo').onclick=fin}
+ $('#give').onclick=()=>{clearTimeout(tick);if(active){X.phase='x';active.stop()}X={phase:'res',react:null};renderDrill();speak(c.en)}}
+function renderDrill(){chips($('#deckChips'),deck,k=>{if(active)active.stop();deck=k;buildQueue();renderDrill()});const el=$('#drill');
+ if(!Q.length||qi>=Q.length){const r=S.rt[today()];el.innerHTML=`<div class="card done"><b class="huge">${Q.length?'BRAVO!':'OK'}</b><p>${Q.length?`今日の平均反応時間は <b>${r&&r[1]?(r[0]/r[1]).toFixed(1)+'秒':'—'}</b>。次は「会話シミュレーション」で、相手のイタリア語に即答してみましょう。`:'このグループで今日やる文はありません。'}</p><div class="row" style="justify-content:center"><button class="btn sun" id="more">もう1セット</button><button class="btn ghost" id="toMeet">会話シミュレーションへ</button></div></div>`;
+  $('#more').onclick=()=>{const pool=ALL.filter(c=>deck==='all'||c.d===deck).sort((a,b)=>(S.prog[a.id]?.b||0)-(S.prog[b.id]?.b||0)||Math.random()-.5);Q=pool.slice(0,+S.per||10);qi=0;X={phase:'ready'};renderDrill()};$('#toMeet').onclick=()=>show('meet');return}
+ const c=Q[qi];
+ if(X.phase==='ready'){
+  el.innerHTML=`<div class="card">${meta(c)}<p class="lbl">ルール</p><p style="margin:0 0 14px">押すと日本語が出て、<b>すぐに録音が始まります</b>。<b>${S.lim}秒以内</b>に話し始めて、止まらずに言い切ってください。言い終わって少し黙ると自動で止まります。</p>
+  <button class="big" id="startB" type="button"><span class="ic">${PLAY}</span><span>スタート<small>${Q.length}問・制限 ${S.lim}秒</small></span></button>
+  <label class="check"><input type="checkbox" id="tm" ${S.typeMode||!SR?'checked':''} ${SR?'':'disabled'}>声が出せない場所なので、打って答える</label>
+  <p class="note">まずは思い出すこと。言葉に詰まったら “Allora… come si dice…” でつないでもOK。【】の付いた文は、その文法を使って言ってみましょう。</p></div>`;
+  $('#tm').onchange=e=>{S.typeMode=e.target.checked;save()};$('#startB').onclick=go;return}
+ if(X.phase==='go'){
+  el.innerHTML=`<div class="card">${meta(c)}<p class="lbl">イタリア語で言う（すぐに！）</p><p class="ja">${esc(c.ja)}</p>
+  <div class="bar" id="bar"><i></i></div><div class="clock"><span id="clk">話し始めて！</span><span>制限 ${S.lim}秒</span></div>
+  ${canSR()?`<p class="live en" id="live" aria-live="polite">…</p><button class="big on" id="stopB" type="button"><span class="ic">${STOP}</span><span><span class="rl">録音中（言い終わったら押す）</span><small>黙ると自動で止まります</small></span></button>`
+  :`<div class="row"><input type="text" id="typed" class="en" placeholder="Italiano" autocomplete="off" autocapitalize="off"><button class="btn" id="typedGo">答え合わせ</button></div><p id="live" class="hide"></p>`}
+  <div class="row"><button class="btn ghost" id="give">わからない（お手本へ）</button></div>
+  ${noMic?'<p class="err">マイクが使えないため、打って答える形にしました。ブラウザの設定でマイクを許可すると、声で答えられます。</p>':''}</div>`;return}
+ // result
+ const kj=judgeKw(c.k,X.heard);const sug=!X.heard?0:(kj.ratio===1&&X.react!=null&&X.react<=S.lim)?2:kj.ratio>=.5?1:0;X.sug=sug;
+ let f='';if(X.heard!==undefined){f=`<p class="lbl">${X.typed?'あなたの答え':'聞き取れたあなたのイタリア語'}</p><p class="heard en">${X.heard?esc(X.heard):'<span style="color:var(--muted)">（聞き取れませんでした）</span>'}</p>`}
+ let sh='';if(X.sh){const j=X.sh;sh=`<div class="fb ${j.miss.length?'g1':'g2'}"><p><b>発音チェック</b>　${j.miss.length?'赤い単語がイタリア語として聞き取られませんでした':'全部聞き取られました！'}</p><p class="words en">${j.cmp.map(w=>`<span class="${w.st}">${esc(w.tok)}</span>`).join(' ')}</p><p class="note" style="margin:0">聞こえたイタリア語：<span class="en">${esc(j.heard||'（なし）')}</span></p>${j.miss.length?`<ul class="snd">${j.miss.slice(0,3).map(w=>`<li><b class="en">${esc(w.tok.replace(/[.,?!]/g,''))}</b>：${esc(tip(w.tok))}</li>`).join('')}</ul>`:''}</div>`}
+ el.innerHTML=`<div class="card">${meta(c)}<p class="lbl">${esc(c.ja)}</p>${f}
+ <div class="scores"><div class="pill ${rtCls(X.react)}"><b>${fmt(X.react)}</b>反応時間・${rtMsg(X.react)}</div><div class="pill ${kj.ratio===1?'good':kj.ratio>=.5?'mid':'bad'}"><b>${Math.round(kj.ratio*100)}%</b>大事な言葉</div></div>
+ ${kwHtml(kj)}<p class="note">✓ の言葉が入っていれば、言い方はお手本と違っても通じます（アクセント記号はなくても大丈夫）。</p>
+ <p class="lbl" style="margin-top:16px">お手本</p><p class="model en">${esc(c.en)}</p><div class="row" style="margin-top:4px">${sayBtns(c.en)}</div>
+ ${canSR()?`<div style="margin-top:14px"><button class="big sub2" id="r2" type="button"><span class="ic">${MIC}</span><span><span class="rl">${X.sh?'もう一度まねして言う':'まねして言う（発音チェック）'}</span><small class="rs">お手本を聞いてから、同じ文を言う</small></span></button></div>`:''}${sh}
+ <div class="rate"><button data-g="0" class="${sug===0?'sug':''}">言えなかった<small>今日もう一度</small></button><button data-g="1" class="${sug===1?'sug':''}">遅い・あやしい<small>明日</small></button><button data-g="2" class="${sug===2?'sug':''}">即答できた<small>間をあける</small></button></div>
+ <p class="note">押すとすぐ次の問題が始まります。色の付いたボタンがおすすめの評価です。</p>
+ <div class="row"><button class="btn ghost" id="redo">↺ 答え直す（すぐ始まる）</button></div></div>`;
+ $('#redo').onclick=go;
+ const r2=$('#r2');if(r2)r2.onclick=()=>{if(active){r2.querySelector('.rl').textContent='…';setTimeout(()=>active&&active.stop(),400);return}hush();r2.classList.add('on');r2.querySelector('.ic').innerHTML=STOP;r2.querySelector('.rl').textContent='話してください（終わったら押す）';
+  listen({onLive:t=>{r2.querySelector('.rs').textContent=t},onDone:r=>{const cmp=compare(c.en,r.text||'');X.sh={cmp,miss:cmp.filter(w=>w.st==='miss'),heard:r.text};renderDrill()}})};
+ el.querySelector('.rate').onclick=e=>{const b=e.target.closest('[data-g]');if(b)grade(c,+b.dataset.g)}}
+function grade(c,g){const p=S.prog[c.id]||{b:0,n:0};p.n=(p.n||0)+1;if(g===2)p.b=Math.min(5,(p.b||0)+1);else if(g===1)p.b=Math.max(1,Math.min(p.b||0,2));else p.b=0;
+ p.due=g===0?today():g===1?addDays(1):addDays(IV[p.b]);p.rt=X.react;S.prog[c.id]=p;save();stats();
+ if(g===0&&Q.filter(x=>x===c).length<2)Q.push(c);qi++;window.scrollTo({top:0});if(qi<Q.length)go();else{X={phase:'ready'};renderDrill()}}
+
+/* ---------- 会話シミュレーション ---------- */
+let M=null,mTick=null;
+function mLine(){return M.s.lines[M.i]}
+function enterTurn(){hush();if(active)active.stop();M.phase='listen';M.tEnd=0;M.showEn=false;M.showTask=!M.oni;M.hint=false;renderMeet();
+ speak(mLine()[0],false,()=>{if(M&&M.phase==='listen'&&!M.tEnd){M.tEnd=now()}})}
+function renderMeet(){clearInterval(mTick);const el=$('#meet');
+ if(!M){el.innerHTML=`<p class="lbl">場面をえらぶ</p><div class="scenes">${SC.map((s,i)=>`<button class="scene" data-i="${i}"><b>${esc(s.t)}</b><span>相手：${esc(s.w)}<br>${esc(s.s)}</span></button>`).join('')}</div>
+  <p class="note">相手のイタリア語が音声で流れます（文は最初は隠れています）。日本語の指示どおりに、<b>相手が話し終わってから${S.lim}秒以内</b>に答えてください。慣れたら「鬼モード」で、日本語の指示なしで、イタリア語だけを聞いて答えます。</p>`;
+  el.querySelector('.scenes').onclick=e=>{const b=e.target.closest('.scene');if(b){M={s:SC[+b.dataset.i],i:0,res:[],oni:false};enterTurn()}};return}
+ const L=M.s.lines,cur=L[M.i];
+ let h=`<div class="row" style="margin:0 0 12px;justify-content:space-between"><b style="font-size:20px">${esc(M.s.t)}${M.oni?' <span class="tag" style="font-size:12px;vertical-align:middle">鬼モード</span>':''}</b><button class="btn ghost" id="back">場面一覧</button></div>`;
+ if(M.phase==='end'){const rs=M.res.filter(Boolean);const avg=rs.filter(r=>r.react!=null);const a=avg.length?avg.reduce((s,r)=>s+r.react,0)/avg.length:null;const kw=rs.length?rs.reduce((s,r)=>s+r.ratio,0)/rs.length:0;
+  h+=`<div class="card"><div class="done" style="padding:10px 0 0"><b class="huge">${kw>=.8&&a!=null&&a<=S.lim?'BRAVO!':'ANCORA'}</b></div>
+  <div class="scores" style="justify-content:center"><div class="pill ${rtCls(a)}"><b>${fmt(a)}</b>平均反応時間</div><div class="pill ${kw>=.8?'good':kw>=.5?'mid':'bad'}"><b>${Math.round(kw*100)}%</b>大事な言葉</div></div>
+  <table class="sum"><tr><th>相手</th><th>お手本</th><th>反応</th></tr>${L.map((l,i)=>{const r=M.res[i];return `<tr><td class="en">${esc(l[0])}</td><td class="en">${esc(l[3])} <button class="say" data-say="${esc(l[3])}" aria-label="読み上げ">${SPK}</button></td><td>${r?fmt(r.react):'—'}</td></tr>`}).join('')}</table>
+  <div class="row" style="justify-content:center"><button class="btn sun" id="again">もう一度</button><button class="btn" id="oni">鬼モードで（指示なし）</button></div></div>`;
+  el.innerHTML=h;$('#back').onclick=()=>{M=null;renderMeet()};
+  $('#again').onclick=()=>{M={s:M.s,i:0,res:[],oni:false};enterTurn()};$('#oni').onclick=()=>{M={s:M.s,i:0,res:[],oni:true};enterTurn()};return}
+ h+=`<p class="lbl">${M.i+1} / ${L.length}</p><div class="msg"><div class="who">${esc(M.s.w)}</div><div class="t en ${M.showEn?'':'hidden-en'}">${M.showEn?esc(cur[0]):'・・・・・・'}</div>${M.showEn?`<div class="tr">${esc(cur[1])}</div>`:''}
+  <div class="tools"><button class="say" id="replay">${SPK}もう一度聞く</button>${M.showEn?'':'<button class="say" id="showEn">原文と訳を見る</button>'}</div></div>`;
+ if(M.phase==='listen'||M.phase==='rec'){
+  h+=`<div class="card"><div class="task"><small>あなたの番</small>${M.showTask?esc(cur[2]):'（指示なし：相手のイタリア語だけで判断して答える） <button class="say" id="showTask">指示を見る</button>'}</div>
+  ${M.hint?`<p class="note" style="margin:0 0 10px">ヒント：<span class="en"><b>${esc(cur[3].split(/\s+/).slice(0,3).join(' '))} …</b></span></p>`:''}
+  <div class="clock" style="margin-bottom:8px"><span id="mclk">${M.tEnd?'':'相手が話しています…'}</span><span>制限 ${S.lim}秒</span></div>
+  ${canSR()?`<button class="big ${M.phase==='rec'?'on':''}" id="ans" type="button"><span class="ic">${M.phase==='rec'?STOP:MIC}</span><span><span class="rl">${M.phase==='rec'?'録音中（言い終わったら押す）':'答える'}</span><small class="rs">${M.phase==='rec'?'黙ると自動で止まります':'押してすぐ話す'}</small></span></button><p class="live en" id="live">${M.phase==='rec'?'…':''}</p>`
+  :`<div class="row"><input type="text" id="mt" class="en" placeholder="Italiano" autocomplete="off" autocapitalize="off"><button class="btn" id="mtGo">答える</button></div>`}
+  <div class="row"><button class="btn ghost" id="hint">ヒント</button><button class="btn ghost" id="skip">わからない（お手本へ）</button></div></div>`}
+ else{const r=M.res[M.i];h+=`<div class="card"><div class="task"><small>指示</small>${esc(cur[2])}</div>
+  <p class="lbl">${r.typed?'あなたの答え':'聞き取れたあなたのイタリア語'}</p><p class="heard en">${r.heard?esc(r.heard):'<span style="color:var(--muted)">（答えなし）</span>'}</p>
+  <div class="scores"><div class="pill ${rtCls(r.react)}"><b>${fmt(r.react)}</b>反応時間・${rtMsg(r.react)}</div><div class="pill ${r.ratio===1?'good':r.ratio>=.5?'mid':'bad'}"><b>${Math.round(r.ratio*100)}%</b>大事な言葉</div></div>${kwHtml(r.kj)}
+  <p class="lbl" style="margin-top:16px">お手本</p><p class="model en">${esc(cur[3])}</p><div class="row" style="margin-top:4px">${sayBtns(cur[3])}</div>
+  <div class="row"><button class="btn sun" id="next">${M.i+1<L.length?'次の発言へ':'会話を終える'}</button><button class="btn ghost" id="redo">↺ 言い直す</button></div></div>`}
+ el.innerHTML=h;
+ $('#back').onclick=()=>{hush();if(active)active.stop();M=null;renderMeet()};
+ $('#replay').onclick=()=>{if(M.phase==='listen')M.tEnd=0;speak(cur[0],false,()=>{if(M&&M.phase==='listen'&&!M.tEnd)M.tEnd=now()});renderMeet()};
+ const se=$('#showEn');if(se)se.onclick=()=>{M.showEn=true;renderMeet()};
+ if(M.phase==='res'){$('#next').onclick=()=>{M.i++;if(M.i<L.length)enterTurn();else{M.phase='end';renderMeet()}};$('#redo').onclick=()=>{M.res[M.i]=null;enterTurn()};return}
+ const st=$('#showTask');if(st)st.onclick=()=>{M.showTask=true;renderMeet()};
+ $('#hint').onclick=()=>{M.hint=true;renderMeet()};
+ const finish=(heard,sa,typed)=>{clearInterval(mTick);const kj=judgeKw(cur[4],heard);const react=heard&&sa&&M.tEnd?Math.max(0,(sa-M.tEnd)/1000):null;
+  M.res[M.i]={heard,react,kj,ratio:kj.ratio,typed};M.phase='res';bump(react);renderMeet()};
+ $('#skip').onclick=()=>{hush();if(active){M.phase='x';active.stop()}finish('',0)};
+ const clk=$('#mclk');
+ if(M.phase==='listen'){mTick=setInterval(()=>{if(!M||!M.tEnd||!clk.isConnected)return;const s=(now()-M.tEnd)/1000;clk.innerHTML=s>S.lim?`<span class="late">${s.toFixed(1)}秒 — 早く！</span>`:`相手が話し終わってから ${s.toFixed(1)}秒`},100)}
+ if(canSR()){const b=$('#ans');b.onclick=()=>{
+   if(M.phase==='rec'){b.querySelector('.rl').textContent='…';setTimeout(()=>active&&active.stop(),400);return}
+   hush();if(!M.tEnd)M.tEnd=now();M.phase='rec';renderMeet();
+   const live=$('#live');
+   listen({onSpeech:()=>{},onLive:t=>{live.textContent=t},onDone:r=>{if(M.phase!=='rec')return;
+    if(r.err==='not-allowed'||r.err==='service-not-allowed'){M.phase='listen';renderMeet();return}
+    finish(r.text,r.speechAt)}})}}
+ else{const inp=$('#mt');let first=0;inp.oninput=()=>{if(!first){first=now();if(!M.tEnd)M.tEnd=first}};
+  const f=()=>{const v=inp.value.trim();if(v)finish(v,first||now(),1)};inp.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();f()}};$('#mtGo').onclick=f}}
+
+/* ---------- 表現集 ---------- */
+function renderBook(){chips($('#bookChips'),bookDeck,k=>{bookDeck=k;renderBook()});const q=$('#q').value.trim().toLowerCase();
+ const list=ALL.filter(c=>(bookDeck==='all'||c.d===bookDeck)&&(!q||c.ja.toLowerCase().includes(q)||c.en.toLowerCase().includes(q)));
+ $('#book').innerHTML=list.length?list.map(c=>{const p=S.prog[c.id];const b=p?.b||0;return `<div class="bk"><div class="j">${esc(c.ja)}</div><div class="e en">${esc(c.en)}</div><div class="row" style="margin:0;gap:8px"><span class="dots">${[1,2,3,4,5].map(i=>`<i class="${b>=i?'f':''}"></i>`).join('')}</span><button class="say" data-say="${esc(c.en)}" aria-label="読み上げ">${SPK}</button></div></div>`}).join(''):'<p class="note">見つかりませんでした。</p>'}
+$('#q').oninput=renderBook;
+
+/* ---------- 画面 ---------- */
+function show(v){hush();if(active){X.phase==='go'&&(X.phase='x');active.stop()}clearTimeout(tick);clearInterval(mTick);
+ document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));for(const [k,id] of [['drill','#vDrill'],['meet','#vMeet'],['book','#vBook']])$(id).classList.toggle('hide',v!==k);
+ if(v==='drill'){if(X.phase!=='res')X={phase:'ready'};renderDrill()}else if(v==='meet'){if(M&&M.phase==='rec')M.phase='listen';renderMeet()}else renderBook()}
+document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.v)};
+$('#rate').value=String(S.rate);$('#rate').onchange=e=>{S.rate=+e.target.value;save()};
+$('#per').value=String(S.per);$('#per').onchange=e=>{S.per=+e.target.value;save();buildQueue();renderDrill()};
+$('#lim').value=String(S.lim);$('#lim').onchange=e=>{S.lim=+e.target.value;save();if(X.phase==='ready')renderDrill()};
+let resetArmed=false;$('#reset').onclick=e=>{if(!resetArmed){resetArmed=true;e.target.textContent='本当に消す（もう一度押す）';return}S.prog={};S.days={};S.rt={};save();resetArmed=false;e.target.textContent='消しました';buildQueue();stats();renderDrill()};
+if(!SR)$('#foot').innerHTML='このブラウザはイタリア語の音声認識に対応していません。パソコンは Chrome、iPhone は Safari で開くと、声で練習できます（打って答えることはできます）。練習の記録はこの端末にだけ保存されます。';
+buildQueue();stats();show('drill');
+}
+</script>
+</body>
+</html>
